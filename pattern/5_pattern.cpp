@@ -1,23 +1,24 @@
 #include<iostream>
 using namespace std;
-void print1(int n){
+
+void print2( int n ){
     for (int i = 1; i <= n; i++)
     {
-        for (int j = 1; j <= n-i+1; j++)
-    
+        for (int j = 0; j < n-i+1; j++)
         {
-            cout << "*" << " ";
+           cout << "*";
         }
         cout << endl;
-        
     }
     
-
 }
-int main(){
-    int t;
-    cin >> t;
-    print1(t);
 
+int main(){
+    int p;
+    cin >> p;
+
+    print2(p);
     return 0;
+
+    
 }
